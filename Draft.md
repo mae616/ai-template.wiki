@@ -1,3 +1,4 @@
+```mermaid
 flowchart TD
 
     %% レイヤー1：開発システム
@@ -34,3 +35,4 @@ flowchart TD
     classDef business fill:#ffe6e6,stroke:#ff7373,color:#660000;
     classDef design fill:#e6f0ff,stroke:#6b8cff,color:#001a66;
     classDef dev fill:#e6ffe6,stroke:#73d673,color:#003300;
+```
